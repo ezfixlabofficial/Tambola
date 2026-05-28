@@ -1,0 +1,15 @@
+{
+  "name": "Tambola Housie Pro",
+  "short_name": "Tambola",
+  "start_url": "./tambola.html",
+  "display": "standalone",
+  "background_color": "#f3e5f5",
+  "theme_color": "#7e57c2",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
